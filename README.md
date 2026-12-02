@@ -21,12 +21,12 @@
 ###  ●	Geometry instruments.
 
 ## PROCEDURE:
-1. Link 1 (r1) = 80mm
-2. Link 2 (r2) = 40mm
-3. Link 3 (r3) = 80mm
-4. Link 4 (r4) = 80mm
-5. Angle (θ2) = 334
-6. The simulation is run using virtual lab
+ ### 1. Link 1 (r1) = 80mm
+ ### 2. Link 2 (r2) = 40mm
+ ### 3. Link 3 (r3) = 80mm
+ ### 4. Link 4 (r4) = 80mm
+ ### 5. Angle (θ2) = 334
+ ### 6. The simulation is run using virtual lab
 
 
 
